@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/41-f3ms01id3g.css","style"]
+:HL["/_next/static/chunks/45ao57w2llu_w.css","style"]
 :HL["/assets/fonts/MidnightLetters-Regular.otf","font",{"crossOrigin":"anonymous","type":"font/otf"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"e33QOwnXXzm8xc2mJvE1C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hcLpErz7QtGtHFanWknh-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/41-f3ms01id3g.css","style"]
+:HL["/_next/static/chunks/45ao57w2llu_w.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/24idmotcb9mzm.css","style"]
 :HL["/assets/fonts/MidnightLetters-Regular.otf","font",{"crossOrigin":"anonymous","type":"font/otf"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"gais","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":131168,"c":"$Q2"}]]
-0:{"b":"e33QOwnXXzm8xc2mJvE1C","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"hcLpErz7QtGtHFanWknh-","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
