@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/45ao57w2llu_w.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/1folvnker26xg.css","style"]
+:HL["/_next/static/chunks/0bjk97tcw5h1u.css","style"]
 :HL["/assets/fonts/MidnightLetters-Regular.otf","font",{"crossOrigin":"anonymous","type":"font/otf"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"cfWuzQ_esdvFH-lkjIDBV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"c09UoahMuUVwP5_7fhfM6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
