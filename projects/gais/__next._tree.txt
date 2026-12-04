@@ -1,9 +1,9 @@
 :HL["/_next/static/chunks/45ao57w2llu_w.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/24idmotcb9mzm.css","style"]
+:HL["/_next/static/chunks/0dgz9atkwdu2d.css","style"]
 :HL["/assets/fonts/MidnightLetters-Regular.otf","font",{"crossOrigin":"anonymous","type":"font/otf"}]
 :HL["/assets/projects/gais.webp","image",{"imageSrcSet":"/assets/projects/gais-small.webp 640w, /assets/projects/gais.webp 1200w","imageSizes":"(max-width: 720px) 100vw, 48vw","fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"gais","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":131168,"c":"$Q2"}]]
-0:{"b":"c09UoahMuUVwP5_7fhfM6","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"_LYt1Kw9QhZqqX6_LfRA7","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
