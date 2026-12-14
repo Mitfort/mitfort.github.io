@@ -1,0 +1,53 @@
+MP / RESEARCH     RAT BRAIN SCANNER
+Reference anatomy · independent of the IMS measurements.
+
+Waxholm Space atlas of the Sprague Dawley rat brain, v4.01
+Rattus norvegicus · RRID:SCR_017124
+BrainGlobe whs_sd_rat_39um distribution 3.0 (39 µm isotropic)
+https://www.nitrc.org/projects/whs-sd-atlas/
+https://www.nitrc.org/frs/shownotes.php?release_id=4822
+https://www.nitrc.org/citation/?group_id=1081
+
+Kleven H, Bjerke IE, Clascá F et al. (2023). Waxholm Space atlas of the rat
+brain: a 3D atlas supporting data analysis and integration. Nature Methods 20,
+1822–1829. https://doi.org/10.1038/s41592-023-02034-3
+Original atlas: Papp EA et al. (2014) https://doi.org/10.1016/j.neuroimage.2014.04.001
+Hippocampal region: Kjonigsen LJ et al. (2015) https://doi.org/10.1016/j.neuroimage.2014.12.080
+Auditory system: Osen KK et al. (2019) https://doi.org/10.1016/j.neuroimage.2019.05.016
+
+The source atlas and the MP / Research adaptations (grouped labels, derived
+surfaces, color mapping, sections and rendered preview) are distributed under
+Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+The license covers these atlas materials separately from the portfolio code
+and the recorded IMS views. No endorsement by the atlas authors is implied.
+
+Sources for the region names, descriptions, hierarchy and spatial relationships:
+https://brainglobe.s3.us-west-2.amazonaws.com/atlas/atlases/whs_sd_rat_39um/3_0/manifest.json
+https://brainglobe.s3.us-west-2.amazonaws.com/atlas/terminologies/whs_sd_rat-terminology/3_0/terminology.csv
+https://brainglobe.s3.us-west-2.amazonaws.com/atlas/annotation-sets/whs_sd_rat-annotation/3_0/annotations.ome.zarr/zarr.json
+
+Preparation
+From research-lab, run
+uv run --no-project --python 3.11 --with scikit-image --with fast-simplification --with zarr --with requests python scripts/prepare-atlas.py
+
+The script reads selected BrainGlobe masks and caches raw chunks in ../atlas-cache.
+The source axes run anterior to posterior, superior to inferior and right to
+left. Every third voxel was retained on each axis (117 µm spacing), beginning
+at source indices 1, 0, 0. The grid was cropped to occupied bounds after
+removing isolated foreground components smaller than 16 sampled voxels.
+The displayed stack is 314 × 113 × 142. Section numbers start at one in the
+cropped grid. R and L refer to the animal. A/P and D/V indicate anterior,
+posterior, dorsal and ventral. Coronal views face the animal.
+
+The mapping in content/atlas.json lists component IDs in assignment order.
+More specific masks replace broader ones. The brainstem group combines
+mesencephalon and rhombencephalon with cerebellum separated. The context
+group covers remaining gray matter and selected fiber tracts. Empty areas
+include unlabeled spaces and omitted structures. Region colors are custom.
+The largest occupied section of each group is computed for each axis.
+Surfaces use a Gaussian-smoothed mask, marching cubes and quadric reduction.
+Fine surface contours can differ slightly from the discrete sections.
+The preview is the initial orthographic render from the scanner's WebGL
+canvas exported as transparent WebP at quality 0.93. No IMS data were used
+to construct or register this model.
